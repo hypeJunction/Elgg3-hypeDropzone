@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/hypedropzone",
-    "version": "3.0.0",
     "type": "elgg-plugin",
     "description": "Drag-n-drop file uploads for Elgg",
     "homepage": "http://hypejunction.com",
