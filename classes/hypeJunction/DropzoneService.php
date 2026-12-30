@@ -18,7 +18,7 @@ class DropzoneService
     {
         $subtype = $request->getParam('subtype');
         if (!$subtype) {
-            $subtype = \elgg_get_plugin_setting('default_upload_subtype', 'hypeDropzone', 'file');
+            $subtype = \elgg_get_plugin_setting('default_upload_subtype', 'hypedropzone', 'file');
         }
         $uploads = $this->saveUploadedFiles('dropzone', ['owner_guid' => \elgg_get_logged_in_user_guid(), 'container_guid' => $request->getParam('container_guid') ?: ELGG_ENTITIES_ANY_VALUE, 'subtype' => $subtype, 'access_id' => ACCESS_PRIVATE, 'origin' => $request->getParam('origin', 'dropzone')]);
         $output = [];
